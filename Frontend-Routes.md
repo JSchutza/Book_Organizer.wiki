@@ -2,21 +2,21 @@
 * `/`
 
 # Characters
-*`/characters`
+* `/characters`
 
 
 # Profile
-*`/profile`
-*`/profile/:search_id`
+* `/profile`
+* `/profile/:search_id`
 
 
 
 # Polls
-*`/polls`
-*`/polls/:pollId`
+* `/polls`
+* `/polls/:pollId`
 
 
 
 # Books
-*`/books`
-*`/books/:bookId`
+* `/books`
+* `/books/:bookId`
