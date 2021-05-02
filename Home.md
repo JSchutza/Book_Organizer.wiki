@@ -23,7 +23,7 @@ Book_Organizer is a app to help authors create and organize books they are curre
 
 
 # [Database Schema](https://github.com/JSchutza/Book_Organizer/wiki/Database-Schema)
-  * Schema here
+  [Schema](https://github.com/JSchutza/Book_Organizer/blob/main/Notes/schema/version_one.JPG)
 
 
 # [API Documentation](https://github.com/JSchutza/Book_Organizer/wiki/API-Documentation)
