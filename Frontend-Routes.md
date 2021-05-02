@@ -13,8 +13,10 @@
 
 # Polls
 `/polls`
+`/polls/:pollId`
 
 
 
 # Books
 `/books`
+`/books/:bookId`
