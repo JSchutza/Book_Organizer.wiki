@@ -65,7 +65,7 @@
 
 # PrivateCharacters
 ### used to create an character for a specific book
-   *`POST /api/book/:bookId/character`
+   * `POST /api/book/:bookId/character`
 --------------------------------------
 ### used to update an specific character for a specific book
    * `PUT /api/book/:bookId/character/:characterId`
@@ -80,7 +80,7 @@
 
 # Pages
 ### used to create an page for a specific book
-   *`POST /api/book/:bookId/page`
+   * `POST /api/book/:bookId/page`
 --------------------------------------
 ### used to update an specific page for a specific book
    * `PUT /api/book/:bookId/page/:pageId`
