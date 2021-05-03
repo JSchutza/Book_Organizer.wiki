@@ -8,7 +8,7 @@
 	• Users can sign up and log in/ out
 	• demo user available
 	• Users are given a unique search_id
-            * created by appending there pk to a random string and then hashed to create the value
+            * created by appending their pk to a random string and then hashed to create the value
 
 
 
