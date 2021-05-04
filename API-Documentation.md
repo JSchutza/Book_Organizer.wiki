@@ -18,7 +18,7 @@
 
 # PublicCharacters
 ### used to get all of the public characters
-   * `GET /api/allCharacters`
+   * `GET /api/characters/all`
 --------------------------------------
 ### used to get all of the public characters that a specific user has created
    * `GET /api/users/:userId/characters`
